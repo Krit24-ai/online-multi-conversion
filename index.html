@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-image: url("img/back.png.jpg");
+    }
+    .navbar {
+         height: 130px;
+         width: 100%;
+         justify-content: center;
+         border-radius: 5px;
+         color: white;
+    }
+    .mainpage {
+        background: radial-gradient(white,rgb(166, 166, 241));
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 60px;
+    }
+    
+    .cont {
+        color: whitesmoke;
+        text-align: center;
+        font-size: 2.5rem;
+        font-weight: 700;
+        font-family: cursive;
+        border-radius: 5px;
+    }
+    .cal {
+        width: 100%;
+        max-width: 320px;
+        text-align: center;
+    }
+    .border {
+        border: 2xp solid transparent;
+    }
+
+</style>
+<body>
+    <header>
+        <div class="navbar">
+            <h1 style="text-align: center;font-size: 3rem;">All Conversion</h1>
+        </div>
+    </header>
+    <p class="cont">Content</p>
+    <div class="mainpage">
+        <div class="cal" >
+            <a href="calculator/cal.html">
+                <img src="img/calu.png" alt="center" style="margin-top: 70px;width:100%;border-radius: 20%;height: auto;">
+            </a>
+        </div>
+        <div class="cal" >
+            <a href="conversion/conversion.html">
+                <img src="img/conversiom.png" alt="center" style="width: 100%;border-radius: 20%;height: auto;">
+            </a>
+        </div>
+    </div>
+</body>
+</html>

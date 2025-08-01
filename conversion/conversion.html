@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Multipurpose Converter</title>
+  <link rel="stylesheet" href="app1.css" />
+</head>
+<body style="background-image: url(back.png.jpg);">
+<a href="../index.html" class="back"> Back</a>
+  <div class="app">
+    <h2>🔄 Multipurpose Converter</h2>
+
+    <select id="conversionType" onchange="loadUnits()">
+      <option value="">Select Type</option>
+      <option value="length">Length</option>
+      <option value="temperature">Temperature</option>
+      <option value="weight">Weight</option>
+    </select>
+
+    <div id="converter" style="display: none;">
+      <input type="number" id="inputValue" placeholder="Enter value" />
+      
+      <div class="unit-select">
+        <select id="fromUnit"></select>
+        <select id="toUnit"></select>
+      </div>
+
+      <button onclick="convert()">Convert</button>
+      <div id="result"></div>
+    </div>
+  </div>
+
+  <script src="app2.js"></script>
+</body>
+</html>
